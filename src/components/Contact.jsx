@@ -3,7 +3,7 @@ import { FaGithub, FaLinkedin, FaMedium } from 'react-icons/fa';
 import { FiCheck, FiCopy, FiMail } from 'react-icons/fi';
 import ExternalLink from './ExternalLink';
 
-const email = 'ataturhan21@gmail.com';
+const email = 'hello@solarityai.com';
 
 const Contact = () => {
     // idle, copied or failed. "Copied" reverts after 2 s; a failed copy keeps the address on screen.
