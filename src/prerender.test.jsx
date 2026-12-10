@@ -9,7 +9,7 @@ import App from './App';
 const contacts = [
   'https://github.com/ataturhan21',
   'https://www.linkedin.com/in/ataturhan21/',
-  'mailto:ataturhan21@gmail.com',
+  'mailto:hello@solarityai.com',
   'https://medium.com/@ataturhan21',
 ];
 

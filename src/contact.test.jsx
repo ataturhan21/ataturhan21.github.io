@@ -5,8 +5,8 @@ import Footer from './components/Footer';
 test('offers working contact paths in the contact section', () => {
   render(<Contact />);
   expect(screen.getByRole('heading', { level: 2, name: 'Get in touch' })).toBeInTheDocument();
-  expect(screen.getByRole('link', { name: 'ataturhan21@gmail.com' }))
-    .toHaveAttribute('href', 'mailto:ataturhan21@gmail.com');
+  expect(screen.getByRole('link', { name: 'hello@solarityai.com' }))
+    .toHaveAttribute('href', 'mailto:hello@solarityai.com');
   expect(screen.getByRole('link', { name: 'Ata Turhan on Medium (opens in a new tab)' }))
     .toHaveAttribute('href', 'https://medium.com/@ataturhan21');
   expect(screen.getByRole('link', { name: 'Ata Turhan on GitHub (opens in a new tab)' }))
@@ -25,7 +25,7 @@ test('links the main site and Solarity AI from the footer', () => {
   expect(screen.getByRole('contentinfo')).toHaveTextContent(`© ${new Date().getFullYear()} Ata Turhan`);
 });
 
-const email = 'ataturhan21@gmail.com';
+const email = 'hello@solarityai.com';
 const setClipboard = (clipboard) => Object.defineProperty(navigator, 'clipboard', { value: clipboard, configurable: true });
 
 afterEach(() => {
