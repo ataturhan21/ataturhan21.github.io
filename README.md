@@ -1,8 +1,10 @@
 # Ata Turhan's Portfolio
 
+**Live demo:** https://ataturhan21.github.io/
+
 A React portfolio presenting Ata Turhan's background, selected AI engineering projects, skills, and contact links.
 
-Live site: https://ataturhan21.github.io/
+Each claim and its proof: [What is proven](docs/what-is-proven.md).
 
 The repository is named `ataturhan21.github.io`, so GitHub Pages serves it at the domain root. The old address, https://ataturhan21.github.io/ata-turhan.github.io/, redirects there.
 
@@ -11,9 +13,10 @@ The repository is named `ataturhan21.github.io`, so GitHub Pages serves it at th
 ```bash
 git clone https://github.com/ataturhan21/ataturhan21.github.io.git
 cd ataturhan21.github.io
-npm ci
-npm start
+./start.sh
 ```
+
+`start.sh` runs `npm ci` and `npm start`. To build the site, load the page and each of its files, and stop, run `./start.sh --check`.
 
 This project uses React 18.3, built with Vite 8 and tested with Vitest 5 (as locked in `package-lock.json`). It needs Node.js 22.22.2 or later on 22, or 24.15 or later, the range every locked package supports, declared in `package.json` `engines`. `.nvmrc` picks Node 24 for local work and deploys (`nvm use`), and CI checks both 22 and 24. `npm start` serves the site at http://localhost:5173 and reloads on save.
 
